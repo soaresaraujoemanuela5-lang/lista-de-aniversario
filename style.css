@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #f3e8ff
+    );
+
+    color: #333;
+    min-height: 100vh;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+    padding: 45px 20px 30px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #8e44ad;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    color: #666;
+}
+
+
+/* CONTAINER */
+
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* ANIVERSARIANTES */
+
+.birthday-people {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+
+    margin-bottom: 40px;
+}
+
+.person {
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.person img {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #d8a4e8;
+
+    margin-bottom: 15px;
+}
+
+.person h2 {
+    color: #8e44ad;
+
+    margin-bottom: 8px;
+}
+
+.person p {
+    color: #777;
+
+    margin-bottom: 15px;
+}
+
+
+/* WHATSAPP */
+
+.whatsapp {
+    display: inline-block;
+
+    background: #25D366;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 11px 18px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.whatsapp:hover {
+    background: #1ebe5d;
+
+    transform: scale(1.03);
+}
+
+
+/* TÍTULO */
+
+.title {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.title h2 {
+    color: #8e44ad;
+
+    font-size: 30px;
+}
+
+.title p {
+    color: #777;
+
+    margin-top: 8px;
+}
+
+
+/* SEÇÃO DE PRESENTES */
+
+.gift-section {
+    margin-bottom: 45px;
+}
+
+.gift-section h3 {
+    background: #8e44ad;
+
+    color: white;
+
+    padding: 15px 20px;
+
+    border-radius: 15px;
+
+    margin-bottom: 15px;
+}
+
+
+/* GRID DOS PRESENTES */
+
+.gifts {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+
+/* CARD DO PRESENTE */
+
+.gift {
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow:
+        0 7px 20px rgba(0, 0, 0, 0.07);
+
+    transition: 0.2s;
+}
+
+.gift:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ÍCONE */
+
+.gift-icon {
+    font-size: 40px;
+
+    margin-bottom: 10px;
+}
+
+
+/* NOME */
+
+.gift h4 {
+    font-size: 19px;
+
+    margin-bottom: 8px;
+}
+
+
+/* DESCRIÇÃO */
+
+.gift p {
+    color: #777;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+}
+
+
+/* PREÇO */
+
+.price {
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #8e44ad;
+
+    margin-bottom: 15px;
+}
+
+
+/* BOTÃO */
+
+.choose-button {
+    width: 100%;
+
+    border: none;
+
+    background: #8e44ad;
+
+    color: white;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.choose-button:hover {
+    background: #732d91;
+}
+
+
+/* PRESENTE ESCOLHIDO */
+
+.choose-button.chosen {
+    background: #27ae60;
+
+    cursor: default;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+
+    padding: 30px 20px;
+
+    color: #777;
+}
+
+
+/* TABLET */
+
+@media (max-width: 800px) {
+
+    .birthday-people {
+        grid-template-columns: 1fr;
+    }
+
+    .gifts {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}
+
+
+/* CELULAR */
+
+@media (max-width: 520px) {
+
+    .gifts {
+        grid-template-columns: 1fr;
+    }
+
+    .person img {
+        width: 120px;
+        height: 120px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+}
